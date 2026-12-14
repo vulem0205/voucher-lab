@@ -1,0 +1,19 @@
+# Keep byte-level research fingerprints stable across Windows and Unix checkouts.
+*.py text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.svg text eol=lf
+*.html text eol=lf
+*.lock text eol=lf
+*.ps1 text eol=lf
+*.cjs text eol=lf
+Dockerfile text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.dockerignore text eol=lf
+# Preserve the original bytes of each receipt and result, including historical CRLF.
+docs/**/*.json -text
+docs/*.json -text

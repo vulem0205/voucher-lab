@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="418" viewBox="0 0 1100 418" role="img" aria-labelledby="title desc">
+<title id="title">Two benchmarks for the same uplift ranking</title>
+<desc id="desc">At 20 percent capacity, all six adjusted intervals include zero against response ranking and lie above zero against random allocation.</desc>
+<rect width="1100" height="418" fill="#f8f6f1" rx="12"/>
+<text x="24" y="32" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" text-anchor="start" fill="#0e6655">VOUCHER LAB     /     FINAL SAMPLE     /     20% CAPACITY</text>
+<text x="1074" y="32" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="end" fill="#465765">Responses per 10,000 eligible rows</text>
+<line x1="24" y1="49" x2="1076" y2="49" stroke="#ddd8ce" stroke-width="1"/>
+<text x="24" y="87" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" text-anchor="start" fill="#151e27">Adjustment</text>
+<text x="24" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#465765">Estimator / assignment</text>
+<text x="24" y="148" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#2b5b84">IPW   /   Pooled</text>
+<text x="24" y="182" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#2b5b84">IPW   /   f43 / f44</text>
+<text x="24" y="216" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#2b5b84">IPW   /   Logistic</text>
+<text x="24" y="250" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#0e6655">DR   /   Pooled</text>
+<text x="24" y="284" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#0e6655">DR   /   f43 / f44</text>
+<text x="24" y="318" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#0e6655">DR   /   Logistic</text>
+<text x="238" y="87" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#151e27">Uplift vs response ranking</text>
+<text x="238" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#465765">All six intervals include zero</text>
+<line x1="238" y1="126" x2="238" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="238" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">-10</text>
+<line x1="318" y1="126" x2="318" y2="332" stroke="#475569" stroke-width="1.6"/>
+<text x="318" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">0</text>
+<line x1="398" y1="126" x2="398" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="398" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">+10</text>
+<line x1="478" y1="126" x2="478" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="478" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">+20</text>
+<line x1="558" y1="126" x2="558" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="558" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">+30</text>
+<line x1="247.08" y1="142" x2="417.99" y2="142" stroke="#2b5b84" stroke-width="2.6"/>
+<line x1="247.08" y1="137" x2="247.08" y2="147" stroke="#2b5b84" stroke-width="2"/>
+<line x1="417.99" y1="137" x2="417.99" y2="147" stroke="#2b5b84" stroke-width="2"/>
+<circle cx="337.3" cy="142" r="5.6" fill="#ffffff" stroke="#2b5b84" stroke-width="2.7"/>
+<text x="635" y="147" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#2b5b84">+2.41</text>
+<line x1="273.75" y1="176" x2="444.82" y2="176" stroke="#2b5b84" stroke-width="2.6"/>
+<line x1="273.75" y1="171" x2="273.75" y2="181" stroke="#2b5b84" stroke-width="2"/>
+<line x1="444.82" y1="171" x2="444.82" y2="181" stroke="#2b5b84" stroke-width="2"/>
+<circle cx="363.78" cy="176" r="5.6" fill="#ffffff" stroke="#2b5b84" stroke-width="2.7"/>
+<text x="635" y="181" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#2b5b84">+5.72</text>
+<line x1="263.02" y1="210" x2="434.29" y2="210" stroke="#2b5b84" stroke-width="2.6"/>
+<line x1="263.02" y1="205" x2="263.02" y2="215" stroke="#2b5b84" stroke-width="2"/>
+<line x1="434.29" y1="205" x2="434.29" y2="215" stroke="#2b5b84" stroke-width="2"/>
+<circle cx="353.17" cy="210" r="5.6" fill="#ffffff" stroke="#2b5b84" stroke-width="2.7"/>
+<text x="635" y="215" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#2b5b84">+4.40</text>
+<line x1="261.05" y1="244" x2="423.93" y2="244" stroke="#0e6655" stroke-width="2.6"/>
+<line x1="261.05" y1="239" x2="261.05" y2="249" stroke="#0e6655" stroke-width="2"/>
+<line x1="423.93" y1="239" x2="423.93" y2="249" stroke="#0e6655" stroke-width="2"/>
+<circle cx="345.47" cy="244" r="5.6" fill="#ffffff" stroke="#0e6655" stroke-width="2.7"/>
+<text x="635" y="249" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#0e6655">+3.43</text>
+<line x1="262.9" y1="278" x2="424.44" y2="278" stroke="#0e6655" stroke-width="2.6"/>
+<line x1="262.9" y1="273" x2="262.9" y2="283" stroke="#0e6655" stroke-width="2"/>
+<line x1="424.44" y1="273" x2="424.44" y2="283" stroke="#0e6655" stroke-width="2"/>
+<circle cx="346.38" cy="278" r="5.6" fill="#ffffff" stroke="#0e6655" stroke-width="2.7"/>
+<text x="635" y="283" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#0e6655">+3.55</text>
+<line x1="260.17" y1="312" x2="422.76" y2="312" stroke="#0e6655" stroke-width="2.6"/>
+<line x1="260.17" y1="307" x2="260.17" y2="317" stroke="#0e6655" stroke-width="2"/>
+<line x1="422.76" y1="307" x2="422.76" y2="317" stroke="#0e6655" stroke-width="2"/>
+<circle cx="344.46" cy="312" r="5.6" fill="#ffffff" stroke="#0e6655" stroke-width="2.7"/>
+<text x="635" y="317" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#0e6655">+3.31</text>
+<text x="675" y="87" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#151e27">Uplift vs random allocation</text>
+<text x="675" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#465765">All six intervals are above zero</text>
+<line x1="675" y1="126" x2="675" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="675" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">-10</text>
+<line x1="755" y1="126" x2="755" y2="332" stroke="#475569" stroke-width="1.6"/>
+<text x="755" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">0</text>
+<line x1="835" y1="126" x2="835" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="835" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">+10</text>
+<line x1="915" y1="126" x2="915" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="915" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">+20</text>
+<line x1="995" y1="126" x2="995" y2="332" stroke="#ddd8ce" stroke-width="1"/>
+<text x="995" y="354" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle" fill="#465765">+30</text>
+<line x1="777.5" y1="142" x2="956.4" y2="142" stroke="#2b5b84" stroke-width="2.6"/>
+<line x1="777.5" y1="137" x2="777.5" y2="147" stroke="#2b5b84" stroke-width="2"/>
+<line x1="956.4" y1="137" x2="956.4" y2="147" stroke="#2b5b84" stroke-width="2"/>
+<circle cx="870.6" cy="142" r="5.6" fill="#2b5b84" stroke="#2b5b84" stroke-width="2.7"/>
+<text x="1072" y="147" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#2b5b84">+14.45</text>
+<line x1="757.61" y1="176" x2="936.76" y2="176" stroke="#2b5b84" stroke-width="2.6"/>
+<line x1="757.61" y1="171" x2="757.61" y2="181" stroke="#2b5b84" stroke-width="2"/>
+<line x1="936.76" y1="171" x2="936.76" y2="181" stroke="#2b5b84" stroke-width="2"/>
+<circle cx="850.4" cy="176" r="5.6" fill="#2b5b84" stroke="#2b5b84" stroke-width="2.7"/>
+<text x="1072" y="181" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#2b5b84">+11.93</text>
+<line x1="780.7" y1="210" x2="961.58" y2="210" stroke="#2b5b84" stroke-width="2.6"/>
+<line x1="780.7" y1="205" x2="780.7" y2="215" stroke="#2b5b84" stroke-width="2"/>
+<line x1="961.58" y1="205" x2="961.58" y2="215" stroke="#2b5b84" stroke-width="2"/>
+<circle cx="874.01" cy="210" r="5.6" fill="#2b5b84" stroke="#2b5b84" stroke-width="2.7"/>
+<text x="1072" y="215" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#2b5b84">+14.88</text>
+<line x1="781.33" y1="244" x2="953.58" y2="244" stroke="#0e6655" stroke-width="2.6"/>
+<line x1="781.33" y1="239" x2="781.33" y2="249" stroke="#0e6655" stroke-width="2"/>
+<line x1="953.58" y1="239" x2="953.58" y2="249" stroke="#0e6655" stroke-width="2"/>
+<circle cx="871.93" cy="244" r="5.6" fill="#0e6655" stroke="#0e6655" stroke-width="2.7"/>
+<text x="1072" y="249" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#0e6655">+14.62</text>
+<line x1="780.26" y1="278" x2="954.75" y2="278" stroke="#0e6655" stroke-width="2.6"/>
+<line x1="780.26" y1="273" x2="780.26" y2="283" stroke="#0e6655" stroke-width="2"/>
+<line x1="954.75" y1="273" x2="954.75" y2="283" stroke="#0e6655" stroke-width="2"/>
+<circle cx="871.56" cy="278" r="5.6" fill="#0e6655" stroke="#0e6655" stroke-width="2.7"/>
+<text x="1072" y="283" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#0e6655">+14.57</text>
+<line x1="778.08" y1="312" x2="950.98" y2="312" stroke="#0e6655" stroke-width="2.6"/>
+<line x1="778.08" y1="307" x2="778.08" y2="317" stroke="#0e6655" stroke-width="2"/>
+<line x1="950.98" y1="307" x2="950.98" y2="317" stroke="#0e6655" stroke-width="2"/>
+<circle cx="868.6" cy="312" r="5.6" fill="#0e6655" stroke="#0e6655" stroke-width="2.7"/>
+<text x="1072" y="317" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="end" fill="#0e6655">+14.20</text>
+<line x1="24" y1="372" x2="1076" y2="372" stroke="#ddd8ce" stroke-width="1"/>
+<text x="24" y="400" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="400" text-anchor="start" fill="#465765">Dots show estimates. Lines show descriptive 95% intervals from 2,000 paired profile bootstrap draws.</text>
+</svg>

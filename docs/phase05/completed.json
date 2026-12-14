@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-14T01:08:38.325082+00:00",
+  "freeze_sha256": "30e7a7a6e25cae50fb4db811d3096f59e7ebeab66d2ae97579e08e3b3310e3ee",
+  "opened_sha256": "1d408b0057f4bd528765b4f1b5a1ab1d434fbd07f63b781b11c6be7a531be810",
+  "checks": [
+    "four raw top-k contrasts and auxiliary swaps",
+    "direct gamma sums",
+    "curve endpoints",
+    "paired area identity"
+  ],
+  "outputs": {
+    "summary.json": "c955403b5a2ed3929fb35b5ef784e097ba5bc303583a90d3944f6153025592dc",
+    "curves.json": "84c016d8185c09e161823bff7781cae9e17c4c2453dd9d0855ec17c8dfdc592b",
+    "economics.json": "eeb14d155ca1d4759994773e0d4558ca9f25342cc2a082ad5f8a440b6c4af7b2"
+  }
+}

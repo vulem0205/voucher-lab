@@ -1,0 +1,21 @@
+# Default deny. No raw data, models, private paths, scripts or opening entrypoint.
+**
+!requirements-web.txt
+!voucher/__init__.py
+!voucher/operations.py
+!voucher/scenarios.py
+!voucher/web.py
+!voucher/static/index.html
+!voucher/static/app.js
+!voucher/static/mark.svg
+!voucher/static/style.css
+!policy/decision.py
+!policy/verify.py
+!policy/scenario.py
+!uplift/ranking.py
+!docs/phase05/freeze.json
+!docs/phase05/opened.json
+!docs/phase05/completed.json
+!docs/phase05/summary.json
+!docs/phase05/economics.json
+!docs/phase05/curves.json
